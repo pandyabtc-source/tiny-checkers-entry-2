@@ -1,5 +1,5 @@
 import json,os,sys,urllib.request as U
-BG=12000
+BG=18000
 TT={}
 N=[0]
 INF=10**9
